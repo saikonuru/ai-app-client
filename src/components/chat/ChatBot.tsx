@@ -30,7 +30,7 @@ const ChatBot = () => {
       setError("");
       popAudio.play();
 
-      const apiUrl = `${import.meta.env.CHAT_API_URL}/api/chat`;
+      const apiUrl = `${import.meta.env.VITE_CHAT_API_URL}/api/chat`;
 
       const { data } = await axios.post<ChatResponse>(apiUrl, {
         prompt,
